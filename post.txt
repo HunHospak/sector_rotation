@@ -1,10 +1,8 @@
-Sector rotation — 2026-12-03 (vs SPY, rel. strength)
+Sector rotation — 2026-12-04 (vs SPY, rel. strength)
 Money leaning IN:
-  ▲ Industrials (XLI)  flow +3.7
-  ▲ Communication Services (XLC)  flow +2.8
-  ▲ Utilities (XLU)  flow +1.9
+  ▲ Industrials (XLI)  flow +4.2
+  ▲ Energy (XLE)  flow +2.3
+  ▲ Utilities (XLU)  flow +2.2
 Leaning OUT:
-  ▼ Health Care (XLV)  flow -2.3
-  ▼ Financials (XLF)  flow -2.1
-  ▼ Real Estate (XLRE)  flow -1.5
+  ▼ Financials (XLF)  flow -1.2
 Relative-strength proxy, not fund-flow data · not investment advice · arkenlabs.eu
