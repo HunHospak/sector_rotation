@@ -1,10 +1,9 @@
-Sector rotation — 2026-12-11 (vs SPY, rel. strength)
+Sector rotation — 2026-12-15 (vs SPY, rel. strength)
 Money leaning IN:
-  ▲ Communication Services (XLC)  flow +7.5
-  ▲ Real Estate (XLRE)  flow +2.8
-  ▲ Consumer Staples (XLP)  flow +1.7
+  ▲ Communication Services (XLC)  flow +4.2
+  ▲ Real Estate (XLRE)  flow +4.0
+  ▲ Consumer Discretionary (XLY)  flow +2.7
 Leaning OUT:
-  ▼ Energy (XLE)  flow -2.7
-  ▼ Technology (XLK)  flow -1.2
-  ▼ Utilities (XLU)  flow -0.7
+  ▼ Energy (XLE)  flow -3.6
+  ▼ Financials (XLF)  flow -2.0
 Relative-strength proxy, not fund-flow data · not investment advice · arkenlabs.eu
