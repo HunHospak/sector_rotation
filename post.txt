@@ -1,9 +1,9 @@
-Sector rotation — 2026-12-18 (vs SPY, rel. strength)
+Sector rotation — 2026-12-21 (vs SPY, rel. strength)
 Money leaning IN:
-  ▲ Technology (XLK)  flow +4.0
-  ▲ Communication Services (XLC)  flow +3.5
+  ▲ Technology (XLK)  flow +5.8
+  ▲ Communication Services (XLC)  flow +4.3
 Leaning OUT:
-  ▼ Materials (XLB)  flow -4.0
-  ▼ Consumer Staples (XLP)  flow -2.9
-  ▼ Health Care (XLV)  flow -2.9
+  ▼ Consumer Staples (XLP)  flow -7.3
+  ▼ Health Care (XLV)  flow -5.2
+  ▼ Materials (XLB)  flow -4.8
 Relative-strength proxy, not fund-flow data · not investment advice · arkenlabs.eu
