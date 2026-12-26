@@ -1,0 +1,150 @@
+{
+  "service": "sector_rotation",
+  "schema_version": "1.0",
+  "generated_at": "2026-12-26T01:45:09+00:00",
+  "status": "active",
+  "ttl_hours": 30,
+  "data": {
+    "benchmark": "SPY",
+    "sectors": [
+      {
+        "sector": "Communication Services",
+        "etf": "XLC",
+        "ret_short": 6.56,
+        "ret_long": 12.37,
+        "rel_short": 3.3,
+        "rel_long": 8.75,
+        "vol_ratio": 0.955,
+        "flow_score": 5.48,
+        "direction": "inflow"
+      },
+      {
+        "sector": "Energy",
+        "etf": "XLE",
+        "ret_short": 6.48,
+        "ret_long": 2.62,
+        "rel_short": 3.21,
+        "rel_long": -1.0,
+        "vol_ratio": 0.989,
+        "flow_score": 1.53,
+        "direction": "inflow"
+      },
+      {
+        "sector": "Industrials",
+        "etf": "XLI",
+        "ret_short": 4.02,
+        "ret_long": 4.46,
+        "rel_short": 0.75,
+        "rel_long": 0.84,
+        "vol_ratio": 0.788,
+        "flow_score": 0.79,
+        "direction": "inflow"
+      },
+      {
+        "sector": "Technology",
+        "etf": "XLK",
+        "ret_short": 1.41,
+        "ret_long": 7.72,
+        "rel_short": -1.86,
+        "rel_long": 4.1,
+        "vol_ratio": 0.776,
+        "flow_score": 0.53,
+        "direction": "inflow"
+      },
+      {
+        "sector": "Real Estate",
+        "etf": "XLRE",
+        "ret_short": 3.17,
+        "ret_long": 3.99,
+        "rel_short": -0.1,
+        "rel_long": 0.37,
+        "vol_ratio": 0.898,
+        "flow_score": 0.09,
+        "direction": "neutral"
+      },
+      {
+        "sector": "Consumer Discretionary",
+        "etf": "XLY",
+        "ret_short": 3.4,
+        "ret_long": 1.53,
+        "rel_short": 0.13,
+        "rel_long": -2.09,
+        "vol_ratio": 0.849,
+        "flow_score": -0.76,
+        "direction": "outflow"
+      },
+      {
+        "sector": "Utilities",
+        "etf": "XLU",
+        "ret_short": 3.11,
+        "ret_long": 1.01,
+        "rel_short": -0.16,
+        "rel_long": -2.61,
+        "vol_ratio": 0.707,
+        "flow_score": -1.14,
+        "direction": "outflow"
+      },
+      {
+        "sector": "Financials",
+        "etf": "XLF",
+        "ret_short": 3.81,
+        "ret_long": -0.34,
+        "rel_short": 0.54,
+        "rel_long": -3.96,
+        "vol_ratio": 0.769,
+        "flow_score": -1.26,
+        "direction": "outflow"
+      },
+      {
+        "sector": "Materials",
+        "etf": "XLB",
+        "ret_short": 3.45,
+        "ret_long": -2.09,
+        "rel_short": 0.18,
+        "rel_long": -5.71,
+        "vol_ratio": 0.785,
+        "flow_score": -2.18,
+        "direction": "outflow"
+      },
+      {
+        "sector": "Health Care",
+        "etf": "XLV",
+        "ret_short": 2.48,
+        "ret_long": -0.8,
+        "rel_short": -0.79,
+        "rel_long": -4.42,
+        "vol_ratio": 0.807,
+        "flow_score": -2.24,
+        "direction": "outflow"
+      },
+      {
+        "sector": "Consumer Staples",
+        "etf": "XLP",
+        "ret_short": 2.15,
+        "ret_long": -2.59,
+        "rel_short": -1.12,
+        "rel_long": -6.21,
+        "vol_ratio": 0.829,
+        "flow_score": -3.16,
+        "direction": "outflow"
+      }
+    ],
+    "rotating_in": [
+      "Communication Services",
+      "Energy",
+      "Industrials",
+      "Technology"
+    ],
+    "rotating_out": [
+      "Consumer Discretionary",
+      "Utilities",
+      "Financials",
+      "Materials",
+      "Health Care",
+      "Consumer Staples"
+    ],
+    "as_of": "2026-12-24",
+    "window_short": 5,
+    "window_long": 20
+  }
+}
